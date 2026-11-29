@@ -28,6 +28,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'circle_node = turtle_bringup.circle_node:main',
         ],
     },
 )
